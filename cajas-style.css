@@ -1,0 +1,143 @@
+/* Importar fuente para títulos */
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+/* Fuente por defecto para todo el sitio */
+
+body {
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Fuente para títulos */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Contenedor principal con caja de imagen y texto 1 */
+
+.info-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 80%;
+    margin: 100px auto;
+    align-items: stretch; 
+}
+
+/* Bloque de imagen */
+
+.image-block {
+    position: relative;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.5s ease-in-out;
+}
+
+.image-block img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-grow: 1;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Efecto hover sobre la imagen */
+
+.image-block:hover img {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+/* Bloque de texto sobre la imagen */
+
+.image-block .text-block {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: #e5583c;
+    padding: 15px;
+    text-align: left;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.image-block:hover .text-block {
+    opacity: 1;
+}
+
+.text-block h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.text-block p {
+    font-size: 16px;
+}
+
+/* Bloque de información */
+
+.info-block, 
+.info-block-secundario {
+    width: 65%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-block h2, 
+.info-block-secund h2 {
+    font-size: 28px;
+    color: #e5583c;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.info-block p, 
+.info-block-secund p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.5;
+    text-align: left;
+}
+
+/* Estilos específicos para el bloque secundario */
+
+.info-block-secundario {
+    width: 80%;
+    align-items: center;
+    text-align: center;
+    margin: 5% auto;
+}
+
+/* Estilos para el recuadro gris de la parte superior */
+
+.info-block-secund {
+    background-color: transparent !important; 
+    box-shadow: none !important; 
+}
+
+.info-block-secund h2 {
+    font-size: 30px;
+    color: #e5583c;
+    margin-bottom: 20px;
+}
+
+.info-block-secund p {
+    font-size: 16px;
+    color: #333;
+}
